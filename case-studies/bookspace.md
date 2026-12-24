@@ -24,9 +24,9 @@ Bookspace gives readers a place to organize their collections, track reading pro
 
 ## Onboarding film
 
-<a href="../assets/bookspace/onboarding.mp4"><img src="../assets/bookspace/onboarding-preview.gif" width="230" alt="Animated preview of the original onboarding film"></a>
+<a href="https://raw.githubusercontent.com/Baran0ner/mobile-product-portfolio/main/assets/bookspace/onboarding.mp4"><img src="../assets/bookspace/onboarding-preview.gif" width="230" alt="Animated preview of the original onboarding film"></a>
 
-[Watch the full original onboarding film (silent, 49 seconds)](https://github.com/Baran0ner/mobile-product-portfolio/blob/main/assets/bookspace/onboarding.mp4)
+[Full onboarding video (49 sec, silent MP4)](https://raw.githubusercontent.com/Baran0ner/mobile-product-portfolio/main/assets/bookspace/onboarding.mp4)
 
 <sub>Current English store assets, plus the in-app onboarding film.</sub>
 

@@ -49,13 +49,13 @@ Reading tracker with a customizable digital bookshelf.
 [App Store](https://apps.apple.com/us/app/bookspace-book-tracker-list/id6822090684) · [Case study & full gallery](case-studies/bookspace.md)
 
 <p align="left">
-<a href="assets/bookspace/onboarding.mp4"><img src="assets/bookspace/onboarding-preview.gif" width="168" alt="Animated Bookspace onboarding preview"></a>
+<a href="https://raw.githubusercontent.com/Baran0ner/mobile-product-portfolio/main/assets/bookspace/onboarding.mp4"><img src="assets/bookspace/onboarding-preview.gif" width="168" alt="Animated Bookspace onboarding preview"></a>
 <img src="assets/bookspace/decorate.jpg" width="168" alt="Bookshelf customization">
 <img src="assets/bookspace/scan.jpg" width="168" alt="Barcode scanner">
 <img src="assets/bookspace/rooms.jpg" width="168" alt="Bookshelf rooms">
 </p>
 
-[Watch the full onboarding film (49 sec, silent)](https://github.com/Baran0ner/mobile-product-portfolio/blob/main/assets/bookspace/onboarding.mp4)
+[Full onboarding video (49 sec, silent MP4)](https://raw.githubusercontent.com/Baran0ner/mobile-product-portfolio/main/assets/bookspace/onboarding.mp4)
 
 
 <sub>Current English store assets, plus the in-app onboarding film.</sub>
