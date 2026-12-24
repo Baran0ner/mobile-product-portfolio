@@ -8,10 +8,18 @@
 
 An AI-assisted study app that turns users' learning materials into explanations, notes, flashcards and practice quizzes. The teach-back flow helps learners identify gaps in their own explanations.
 
-<p align="center">
-<img src="../assets/feynman-1.jpg" width="220" alt="Study companion">
-<img src="../assets/feynman-3.jpg" width="220" alt="Study material upload">
+<p align="left">
+<img src="../assets/feynman/materials.jpg" width="168" alt="Study material upload">
+<img src="../assets/feynman/practice.jpg" width="168" alt="Quizzes and teach-back">
+<img src="../assets/feynman/learn.jpg" width="168" alt="Step-by-step learning">
+<img src="../assets/feynman/study.jpg" width="168" alt="AI study companion">
 </p>
+
+<p align="left">
+<img src="../assets/feynman/progress.jpg" width="168" alt="Study progress">
+</p>
+
+<sub>Current English Google Play phone screenshots.</sub>
 
 ## Product work
 

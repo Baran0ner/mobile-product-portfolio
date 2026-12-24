@@ -8,10 +8,18 @@
 
 A daily reflection app with affirmations, journaling, customizable vision boards and personal AI-generated audio.
 
-<p align="center">
-<img src="../assets/luna-1.jpg" width="220" alt="Daily ritual">
-<img src="../assets/luna-2.jpg" width="220" alt="Affirmation cards">
+<p align="left">
+<img src="../assets/luna/listening.jpg" width="168" alt="Daily listening">
+<img src="../assets/luna/affirmations.jpg" width="168" alt="Affirmations">
+<img src="../assets/luna/streak.jpg" width="168" alt="Daily streak">
+<img src="../assets/luna/ai.jpg" width="168" alt="AI reflection">
 </p>
+
+<p align="left">
+<img src="../assets/luna/dreams.jpg" width="168" alt="Vision and reflection">
+</p>
+
+<sub>December 2026 store creative refresh. The live listing may show an earlier design.</sub>
 
 ## Product work
 

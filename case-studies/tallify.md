@@ -8,10 +8,18 @@
 
 A mobile app designed to help users build consistent wellness habits through personalized routines, posture exercises, goal tracking and AI coaching. It is a consumer subscription product, not a medical service.
 
-<p align="center">
-<img src="../assets/tallify-2.jpg" width="220" alt="Daily routine">
-<img src="../assets/tallify-3.jpg" width="220" alt="Personal AI coach">
+<p align="left">
+<img src="../assets/tallify/plan.jpg" width="168" alt="Personalized plan">
+<img src="../assets/tallify/progress.jpg" width="168" alt="Progress tracking">
+<img src="../assets/tallify/exercise.jpg" width="168" alt="At-home exercise">
+<img src="../assets/tallify/ai-coach.jpg" width="168" alt="AI coach">
 </p>
+
+<p align="left">
+<img src="../assets/tallify/nutrition.jpg" width="168" alt="Nutrition guidance">
+</p>
+
+<sub>Current English Google Play phone creatives, matched to the latest project exports.</sub>
 
 ## My work
 
